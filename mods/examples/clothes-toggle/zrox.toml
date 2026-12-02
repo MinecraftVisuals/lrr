@@ -1,0 +1,5 @@
+[zrox]
+log_file = true
+
+[keys]
+toggle_clothes = "F3"
